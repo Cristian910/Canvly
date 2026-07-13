@@ -1,0 +1,15 @@
+{
+  "status": {
+    "draft": "Draft",
+    "submitted": "Submitted",
+    "in_review": "In review",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "approvedBy": "{{clientName}} approved {{deliveryName}}",
+  "pendingCount_one": "{{count}} pending delivery",
+  "pendingCount_other": "{{count}} pending deliveries",
+  "versionLabel": "Version {{version}}",
+  "approve": "Approve delivery",
+  "requestRevision": "Request revision"
+}

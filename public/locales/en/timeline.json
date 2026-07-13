@@ -1,0 +1,20 @@
+{
+  "phase": {
+    "drag": "Drag to move the phase",
+    "resize": "Drag to change duration",
+    "conflict": "Conflict detected with another phase",
+    "snap": "Phase snapped to nearest day",
+    "noPhases": "No phases yet. Add one to get started."
+  },
+  "zoom": {
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "label": "View"
+  },
+  "contextMenu": {
+    "edit": "Edit phase",
+    "duplicate": "Duplicate phase",
+    "delete": "Delete phase"
+  }
+}

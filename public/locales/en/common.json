@@ -1,0 +1,15 @@
+{
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "loading": "Loading...",
+  "error": {
+    "generic": "An unexpected error occurred",
+    "notFound": "Not found"
+  },
+  "roles": {
+    "agent": "Agent",
+    "client": "Client"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "phase": {
+    "drag": "Arrastrá para mover la fase",
+    "resize": "Arrastrá para cambiar la duración",
+    "conflict": "Conflicto detectado con otra fase",
+    "snap": "La fase se ajustó al día más cercano",
+    "noPhases": "Sin fases. Agregá una para comenzar."
+  },
+  "zoom": {
+    "day": "Día",
+    "week": "Semana",
+    "month": "Mes",
+    "label": "Vista"
+  },
+  "contextMenu": {
+    "edit": "Editar fase",
+    "duplicate": "Duplicar fase",
+    "delete": "Eliminar fase"
+  }
+}

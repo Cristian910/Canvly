@@ -1,0 +1,10 @@
+{
+  "search": {
+    "placeholder": "Buscar cliente...",
+    "noResults": "Sin resultados para \"{{query}}\"",
+    "loading": "Buscando..."
+  },
+  "count_one": "{{count}} cliente",
+  "count_other": "{{count}} clientes",
+  "addClient": "Nuevo cliente"
+}

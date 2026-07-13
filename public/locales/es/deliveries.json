@@ -1,0 +1,15 @@
+{
+  "status": {
+    "draft": "Borrador",
+    "submitted": "Enviada",
+    "in_review": "En revisión",
+    "approved": "Aprobada",
+    "rejected": "Rechazada"
+  },
+  "approvedBy": "{{clientName}} aprobó {{deliveryName}}",
+  "pendingCount_one": "{{count}} entrega pendiente",
+  "pendingCount_other": "{{count}} entregas pendientes",
+  "versionLabel": "Versión {{version}}",
+  "approve": "Aprobar entrega",
+  "requestRevision": "Solicitar revisión"
+}
