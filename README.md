@@ -1,5 +1,7 @@
 # Canvly — Creative Project Studio
 
+**🔗 Demo en vivo:** [Canvly.app](https://canvly.vercel.app/) &nbsp;·&nbsp; **Repo:** [github.com/Cristian910/Canvly](https://github.com/Cristian910/Canvly)
+
 **Una plataforma de gestión de proyectos creativos, pensada para freelancers y agencias que necesitan algo más profesional que una hoja de cálculo y más simple que Jira.**
 
 Canvly resuelve un problema real: un diseñador o agencia que maneja varios proyectos con clientes distintos necesita una forma de planificar fases, subir entregas, recibir feedback puntual sobre una imagen, facturar y mantener al cliente informado — todo sin que el cliente tenga que aprender una herramienta compleja. Canvly separa esa experiencia en dos interfaces que comparten el mismo motor de datos: un **panel de agencia** denso y potente, y un **portal de cliente** minimalista pensado para aprobar en dos clics.
@@ -112,6 +114,10 @@ src/
 
 ## Próximos pasos
 
+Documentado con honestidad, porque un roadmap también dice algo del criterio de quien lo escribe:
+
 - Exportación real de propuestas a PDF con `jsPDF` (ya está como dependencia, hoy se usa impresión del navegador).
 - Tests de componentes para el Dashboard y el Calendario (los algoritmos core ya están cubiertos; falta la capa de UI).
 - Terminar de migrar el sistema de traducciones a `react-i18next` en todos los módulos — hoy convive con un sistema más simple basado en `localStorage` que cubre el 100% del copy pero duplica un poco de lógica.
+
+---
